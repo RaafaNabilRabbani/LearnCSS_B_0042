@@ -1,0 +1,1 @@
+![Preview](image/fotoFull.png)
